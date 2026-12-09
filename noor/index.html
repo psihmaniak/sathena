@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Noor — two sides, one light</title>
+  <meta name="description" content="Good and evil are one coin. Fear is misunderstanding. Listen — and use the light in your head." />
+  <meta property="og:title" content="Noor — two sides, one light" />
+  <meta property="og:description" content="A short visual on duality, fear, and the guide within." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="haze"></div>
+    <div class="orb"></div>
+    <canvas id="dust" class="dust"></canvas>
+  </div>
+
+  <header class="nav">
+    <a class="mark" href="#top">Noor</a>
+    <span class="nav-whisper">listen · don't go blind</span>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Opening">
+      <p class="brand">Noor</p>
+      <h1>Two sides. One light.</h1>
+      <p class="lede">What we call good and evil share the same metal. The fracture is fear — and fear is only misunderstanding, wearing a louder name.</p>
+      <div class="cta-row">
+        <a class="cta" href="#coin">See the coin</a>
+        <a class="cta ghost" href="#guide">Find the guide</a>
+      </div>
+    </section>
+
+    <section id="coin" class="panel coin-panel" aria-labelledby="coin-title">
+      <div class="panel-copy">
+        <p class="eyebrow">01 · Duality</p>
+        <h2 id="coin-title">There is no good and evil</h2>
+        <p>They are faces of one coin. Turn it: the edge is the same. The only “evil” we meet is ourselves — and the fear that rises when we forget we are looking at our own reflection.</p>
+        <p class="soft">Fear is not another force. It is misunderstanding, made visible.</p>
+      </div>
+      <div class="coin-stage">
+        <button type="button" class="coin" id="coinBtn" aria-label="Flip the coin between good and evil">
+          <span class="coin-inner" id="coinInner">
+            <span class="face face-a">
+              <span class="face-label">Good</span>
+              <span class="face-sub">what we claim</span>
+            </span>
+            <span class="face face-b">
+              <span class="face-label">Evil</span>
+              <span class="face-sub">what we fear</span>
+            </span>
+          </span>
+        </button>
+        <p class="hint" id="coinHint">Tap the coin — both faces are the same metal</p>
+        <div class="metal-bar" aria-hidden="true">
+          <span>same alloy</span>
+          <i></i>
+          <span>same weight</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="fear" class="panel fear-panel" aria-labelledby="fear-title">
+      <div class="panel-copy center">
+        <p class="eyebrow">02 · The loop</p>
+        <h2 id="fear-title">Fear is misunderstanding, looping</h2>
+        <p>Self judges. Judgment births fear. Fear darkens sight. Darkened sight misreads the self again. Break the loop and the “evil” thins — because it was never separate from the one who saw it.</p>
+      </div>
+      <figure class="loop" aria-label="Cycle from self through fear back to clarity">
+        <svg viewBox="0 0 640 360" role="img" aria-labelledby="loop-caption">
+          <title id="loop-caption">Self to judgment to fear to misunderstanding, then a path to clarity</title>
+          <defs>
+            <linearGradient id="arc" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#c4a574" stop-opacity="0.15" />
+              <stop offset="50%" stop-color="#e8d5a8" stop-opacity="0.85" />
+              <stop offset="100%" stop-color="#c4a574" stop-opacity="0.15" />
+            </linearGradient>
+            <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+              <path d="M0,0 L8,4 L0,8 Z" fill="#e8d5a8" opacity="0.7" />
+            </marker>
+          </defs>
+          <path class="loop-path" d="M120,180 C120,80 280,60 320,60 C360,60 520,80 520,180 C520,280 360,300 320,300 C280,300 120,280 120,180 Z" fill="none" stroke="url(#arc)" stroke-width="2" />
+          <circle class="node n1" cx="120" cy="180" r="46" />
+          <circle class="node n2" cx="320" cy="60" r="46" />
+          <circle class="node n3" cx="520" cy="180" r="46" />
+          <circle class="node n4" cx="320" cy="300" r="46" />
+          <text x="120" y="176" text-anchor="middle" class="node-t">Self</text>
+          <text x="120" y="196" text-anchor="middle" class="node-s">the only place</text>
+          <text x="320" y="56" text-anchor="middle" class="node-t">Judgment</text>
+          <text x="320" y="76" text-anchor="middle" class="node-s">good / evil</text>
+          <text x="520" y="176" text-anchor="middle" class="node-t">Fear</text>
+          <text x="520" y="196" text-anchor="middle" class="node-s">misread as foe</text>
+          <text x="320" y="296" text-anchor="middle" class="node-t">Misread</text>
+          <text x="320" y="316" text-anchor="middle" class="node-s">feeds the self</text>
+          <path class="break" d="M320,118 L320,242" stroke="#7eb8a8" stroke-width="2" stroke-dasharray="4 6" marker-end="url(#arrow)" opacity="0" />
+          <text class="break-label" x="338" y="186" opacity="0">clarity</text>
+        </svg>
+        <button type="button" class="cta slim" id="breakLoop">Watch the loop break</button>
+        <figcaption>Source: the principles you named · not a moral scorecard — a map of attention</figcaption>
+      </figure>
+    </section>
+
+    <section id="guide" class="panel guide-panel" aria-labelledby="guide-title">
+      <div class="panel-copy">
+        <p class="eyebrow">03 · The mend</p>
+        <h2 id="guide-title">Sent to fix the mistake — listen, never go blind</h2>
+        <p>A son was sent to repair what fear broke. Hear that. Then check it with the god that lives in your head — in this telling, that god is <em>logic</em>. In yours it may wear another name. Blindness is not faith; faith that cannot be questioned is just fear in holy clothes.</p>
+      </div>
+      <div class="compass" role="img" aria-label="Balance between listening and inner logic">
+        <div class="compass-ring">
+          <div class="needle" id="needle"></div>
+          <div class="hub"></div>
+          <span class="c-label north">Listen</span>
+          <span class="c-label south">Test</span>
+          <span class="c-label west">Blindness</span>
+          <span class="c-label east">Clarity</span>
+        </div>
+        <p class="compass-readout" id="compassReadout">Drag the needle — true north is listen <em>and</em> test</p>
+        <input type="range" id="compassRange" min="0" max="100" value="72" aria-label="Balance between blind acceptance and tested listening" />
+      </div>
+    </section>
+
+    <section class="panel close-panel" aria-labelledby="close-title">
+      <p class="eyebrow">Carry this</p>
+      <h2 id="close-title">Share the light, not the fear</h2>
+      <p class="lede short">If it is true, and the people you love do not suffer for it — then the name and the domain are only vessels. The light is the thing.</p>
+      <p class="soft brand-foot">Noor · may travel as Awetum when you are ready</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built to be seen · not to replace your own guide</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
